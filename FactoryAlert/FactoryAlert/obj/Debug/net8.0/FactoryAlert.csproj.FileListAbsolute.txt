@@ -1,0 +1,14 @@
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\bin\Debug\net8.0\FactoryAlert.exe
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\bin\Debug\net8.0\FactoryAlert.deps.json
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\bin\Debug\net8.0\FactoryAlert.runtimeconfig.json
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\bin\Debug\net8.0\FactoryAlert.dll
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\bin\Debug\net8.0\FactoryAlert.pdb
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\FactoryAlert.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\FactoryAlert.AssemblyInfoInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\FactoryAlert.AssemblyInfo.cs
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\FactoryAlert.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\FactoryAlert.dll
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\refint\FactoryAlert.dll
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\FactoryAlert.pdb
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\FactoryAlert.genruntimeconfig.cache
+C:\Users\PC-1\Desktop\Práctica2\FactoryAlert\FactoryAlert\obj\Debug\net8.0\ref\FactoryAlert.dll

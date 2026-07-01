@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SecureBank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{445EAA66-975A-4C9C-B986-673F02462054}|SecureBank\\SecureBank.csproj|c:\\users\\pc-1\\desktop\\pr\u00E1ctica2\\securebank\\securebank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445EAA66-975A-4C9C-B986-673F02462054}|SecureBank\\SecureBank.csproj|solutionrelative:securebank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445EAA66-975A-4C9C-B986-673F02462054}|SecureBank\\SecureBank.csproj|c:\\users\\pc-1\\desktop\\pr\u00E1ctica2\\securebank\\securebank\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445EAA66-975A-4C9C-B986-673F02462054}|SecureBank\\SecureBank.csproj|solutionrelative:securebank\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Transaccion.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SecureBank\\SecureBank\\Transaccion.cs",
+              "RelativeDocumentMoniker": "SecureBank\\Transaccion.cs",
+              "ToolTip": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SecureBank\\SecureBank\\Transaccion.cs",
+              "RelativeToolTip": "SecureBank\\Transaccion.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAYwEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T01:16:21.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SecureBank\\SecureBank\\Program.cs",
+              "RelativeDocumentMoniker": "SecureBank\\Program.cs",
+              "ToolTip": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SecureBank\\SecureBank\\Program.cs",
+              "RelativeToolTip": "SecureBank\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T01:13:33.655Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

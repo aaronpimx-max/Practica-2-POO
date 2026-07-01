@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SmartToll\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C22C7FCF-08F1-42E2-ACAA-6827739CF4A6}|SmartToll\\SmartToll.csproj|c:\\users\\pc-1\\desktop\\pr\u00E1ctica2\\smarttoll\\smarttoll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C22C7FCF-08F1-42E2-ACAA-6827739CF4A6}|SmartToll\\SmartToll.csproj|solutionrelative:smarttoll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C22C7FCF-08F1-42E2-ACAA-6827739CF4A6}|SmartToll\\SmartToll.csproj|c:\\users\\pc-1\\desktop\\pr\u00E1ctica2\\smarttoll\\smarttoll\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C22C7FCF-08F1-42E2-ACAA-6827739CF4A6}|SmartToll\\SmartToll.csproj|solutionrelative:smarttoll\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SmartToll\\SmartToll\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "SmartToll\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SmartToll\\SmartToll\\Vehiculo.cs",
+              "RelativeToolTip": "SmartToll\\Vehiculo.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwCYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:33:54.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SmartToll\\SmartToll\\Program.cs",
+              "RelativeDocumentMoniker": "SmartToll\\Program.cs",
+              "ToolTip": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\SmartToll\\SmartToll\\Program.cs",
+              "RelativeToolTip": "SmartToll\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:31:34.705Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

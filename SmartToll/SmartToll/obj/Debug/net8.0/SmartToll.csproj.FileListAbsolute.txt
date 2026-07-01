@@ -1,0 +1,14 @@
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\bin\Debug\net8.0\SmartToll.exe
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\bin\Debug\net8.0\SmartToll.deps.json
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\bin\Debug\net8.0\SmartToll.runtimeconfig.json
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\bin\Debug\net8.0\SmartToll.dll
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\bin\Debug\net8.0\SmartToll.pdb
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\SmartToll.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\SmartToll.AssemblyInfoInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\SmartToll.AssemblyInfo.cs
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\SmartToll.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\SmartToll.dll
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\refint\SmartToll.dll
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\SmartToll.pdb
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\SmartToll.genruntimeconfig.cache
+C:\Users\PC-1\Desktop\Práctica2\SmartToll\SmartToll\obj\Debug\net8.0\ref\SmartToll.dll

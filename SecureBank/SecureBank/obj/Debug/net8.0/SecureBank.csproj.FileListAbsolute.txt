@@ -1,0 +1,14 @@
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\bin\Debug\net8.0\SecureBank.exe
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\bin\Debug\net8.0\SecureBank.deps.json
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\bin\Debug\net8.0\SecureBank.runtimeconfig.json
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\bin\Debug\net8.0\SecureBank.dll
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\bin\Debug\net8.0\SecureBank.pdb
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\SecureBank.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\SecureBank.AssemblyInfoInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\SecureBank.AssemblyInfo.cs
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\SecureBank.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\SecureBank.dll
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\refint\SecureBank.dll
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\SecureBank.pdb
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\SecureBank.genruntimeconfig.cache
+C:\Users\PC-1\Desktop\Práctica2\SecureBank\SecureBank\obj\Debug\net8.0\ref\SecureBank.dll

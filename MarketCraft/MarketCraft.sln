@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarketCraft", "MarketCraft\MarketCraft.csproj", "{8BD92542-6797-4622-B891-42123EAB7DF8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BD92542-6797-4622-B891-42123EAB7DF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BD92542-6797-4622-B891-42123EAB7DF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BD92542-6797-4622-B891-42123EAB7DF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BD92542-6797-4622-B891-42123EAB7DF8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CCA6041B-A9BF-479D-A39D-A69296D8052D}
+	EndGlobalSection
+EndGlobal

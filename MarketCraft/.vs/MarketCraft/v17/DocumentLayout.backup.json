@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\MarketCraft\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD92542-6797-4622-B891-42123EAB7DF8}|MarketCraft\\MarketCraft.csproj|c:\\users\\pc-1\\desktop\\pr\u00E1ctica2\\marketcraft\\marketcraft\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD92542-6797-4622-B891-42123EAB7DF8}|MarketCraft\\MarketCraft.csproj|solutionrelative:marketcraft\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD92542-6797-4622-B891-42123EAB7DF8}|MarketCraft\\MarketCraft.csproj|c:\\users\\pc-1\\desktop\\pr\u00E1ctica2\\marketcraft\\marketcraft\\itemmercado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD92542-6797-4622-B891-42123EAB7DF8}|MarketCraft\\MarketCraft.csproj|solutionrelative:marketcraft\\itemmercado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemMercado.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\MarketCraft\\MarketCraft\\ItemMercado.cs",
+              "RelativeDocumentMoniker": "MarketCraft\\ItemMercado.cs",
+              "ToolTip": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\MarketCraft\\MarketCraft\\ItemMercado.cs",
+              "RelativeToolTip": "MarketCraft\\ItemMercado.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwFcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T00:36:20.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\MarketCraft\\MarketCraft\\Program.cs",
+              "RelativeDocumentMoniker": "MarketCraft\\Program.cs",
+              "ToolTip": "C:\\Users\\PC-1\\Desktop\\Pr\u00E1ctica2\\MarketCraft\\MarketCraft\\Program.cs*",
+              "RelativeToolTip": "MarketCraft\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T00:35:00.305Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

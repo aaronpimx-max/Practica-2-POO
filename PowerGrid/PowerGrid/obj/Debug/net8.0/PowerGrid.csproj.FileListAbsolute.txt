@@ -1,0 +1,14 @@
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\bin\Debug\net8.0\PowerGrid.exe
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\bin\Debug\net8.0\PowerGrid.deps.json
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\bin\Debug\net8.0\PowerGrid.runtimeconfig.json
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\bin\Debug\net8.0\PowerGrid.dll
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\bin\Debug\net8.0\PowerGrid.pdb
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\PowerGrid.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\PowerGrid.AssemblyInfoInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\PowerGrid.AssemblyInfo.cs
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\PowerGrid.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\PowerGrid.dll
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\refint\PowerGrid.dll
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\PowerGrid.pdb
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\PowerGrid.genruntimeconfig.cache
+C:\Users\PC-1\Desktop\Práctica2\PowerGrid\PowerGrid\obj\Debug\net8.0\ref\PowerGrid.dll

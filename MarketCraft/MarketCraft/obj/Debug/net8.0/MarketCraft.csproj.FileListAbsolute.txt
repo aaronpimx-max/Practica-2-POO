@@ -1,0 +1,14 @@
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\bin\Debug\net8.0\MarketCraft.exe
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\bin\Debug\net8.0\MarketCraft.deps.json
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\bin\Debug\net8.0\MarketCraft.runtimeconfig.json
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\bin\Debug\net8.0\MarketCraft.dll
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\bin\Debug\net8.0\MarketCraft.pdb
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\MarketCraft.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\MarketCraft.AssemblyInfoInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\MarketCraft.AssemblyInfo.cs
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\MarketCraft.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\MarketCraft.dll
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\refint\MarketCraft.dll
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\MarketCraft.pdb
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\MarketCraft.genruntimeconfig.cache
+C:\Users\PC-1\Desktop\Práctica2\MarketCraft\MarketCraft\obj\Debug\net8.0\ref\MarketCraft.dll
